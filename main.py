@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Pure-stdlib PNG renderer: no Pillow, no network.
 """Shiba Barista Latte Art Sprint — one original picture, pure stdlib.
 
 A focused Shiba Inu barista (Momo) pours a milk stream into a big ceramic
